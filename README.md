@@ -135,6 +135,9 @@ Indian Institute of Information Technology, Sri City, India
 
 ## 💼 Experience and Leadership
 
+**Full Stack Developer Intern** — Atomprix Technologies Pvt Ltd (Vahni AI) *(Jun 2026 – Jul 2026)*  
+Collaborated with the core team on full-stack feature development, testing, and debugging for the Vahni AI product.
+
 **Director, Management Department** — Entrepreneurship Cell, IIIT Sri City *(Sept 2025 – May 2026)*
 
 **Member, Developer Relations** — Google Developer Groups (GDG) *(Sept 2025 – May 2026)*
