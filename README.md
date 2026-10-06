@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm a second-year B.Tech CSE student at **IIIT Sri City**, building production-grade full-stack applications and conducting research at the intersection of **graph neural networks**, **reinforcement learning**, and **large language models**.
+I'm a third-year B.Tech CSE student at **IIIT Sri City**, building production-grade full-stack applications and conducting research at the intersection of **graph neural networks**, **reinforcement learning**, and **large language models**.
 
 My current research — **SafeGAT**, an LLM-augmented Graph Attention RL framework for adaptive traffic signal control — is under peer review. I care deeply about writing clean, scalable code and translating complex systems into ideas that teams can act on.
 
