@@ -12,13 +12,24 @@
 
 ## About Me
 
-I'm a third-year B.Tech CSE student at **IIIT Sri City**, building production-grade full-stack applications and conducting research at the intersection of **graph neural networks**, **reinforcement learning**, and **large language models**.
+I'm a third-year B.Tech CSE student at **IIIT Sri City**, building production-grade full-stack applications and conducting research at the intersection of **reinforcement learning**, **computer vision**, and **large language models**.
 
-My current research — **SafeGAT**, an LLM-augmented Graph Attention RL framework for adaptive traffic signal control — is under peer review. I care deeply about writing clean, scalable code and translating complex systems into ideas that teams can act on.
+I recently presented my work on **CLIP-guided reward shaping for RL** at **CVIP 2026, NIT Calicut**, and **SafeGAT**, an LLM-augmented Graph Attention RL framework for traffic signal control, is under peer review. I care deeply about writing clean, scalable code and translating complex systems into ideas that teams can act on.
 
 ---
 
 ## 🔬 Research
+
+### Domain Gap in Vision-Language Reward Shaping — *Presented at CVIP 2026, NIT Calicut*
+> A Systematic Study of CLIP-Guided RL in Synthetic Environments · Co-author and corresponding author
+
+- Tests whether CLIP image-text similarity can replace a hand-written reward for Q-learning agents in MiniGrid and MiniWorld
+- Finds no significant link between CLIP similarity and distance to the goal (r = 0.098, p = 0.595 over all 32 reachable states), so CLIP-guided agents never reach it
+- A distance-reward control reaches **98.6% ± 0.8%** success over five seeds
+
+📂 [`Bhuvithaandurthi/clip-rl-domain-gap`](https://github.com/Bhuvithaandurthi/clip-rl-domain-gap)
+
+---
 
 ### SafeGAT — *Manuscript Under Review*
 > LLM-augmented Graph Attention RL framework for adaptive traffic signal control
@@ -31,19 +42,75 @@ My current research — **SafeGAT**, an LLM-augmented Graph Attention RL framewo
 
 ---
 
+### CTF-Vision — *Visual RL in a 3D Forest Capture-the-Flag Game*
+> Which observations help a recurrent PPO agent most: pixels, detections or keypoint graphs?
+
+- Compares a pixel CNN, object detection and a keypoint graph (GATv2 encoder) in a procedurally generated 3D forest
+- Covers a four-stage curriculum up to 5v5, plus robustness to image perturbations with and without augmentation
+- Diagnoses why PPO from scratch never learns the full 5v5 game, while imitating a path-planning oracle does
+
+📂 [`harshitak13/forest-ctf-rl-cv`](https://github.com/harshitak13/forest-ctf-rl-cv)
+
+---
+
 ## 🛠️ Tech Stack
 
 | Domain | Technologies |
 |---|---|
 | **Languages** | Python, C, C++17, Go, JavaScript, TypeScript, HTML, CSS |
-| **Web / Full-Stack** | React, Next.js, Node.js, REST APIs, JWT, MongoDB, Firebase, Supabase, Vercel |
-| **ML / RL** | PyTorch, OpenAI Gym, SUMO, DQN, DDQN, PPO, CoLight, Multi-Agent RL |
-| **Concepts** | Graph Attention Networks, LLM Integration, Reward Shaping, Policy Gradient, RBAC |
-| **Tools** | Git / GitHub, Linux, VS Code |
+| **Web / Full-Stack** | React, Next.js, Node.js, Express, FastAPI, REST APIs, WebSockets, JWT, WebAuthn, PostgreSQL, Redis, MongoDB, Firebase, Supabase |
+| **ML / RL** | PyTorch, OpenAI Gym, MiniGrid, SUMO, CLIP, Q-Learning, DQN, DDQN, PPO, CoLight, Multi-Agent RL |
+| **Concepts** | Graph Attention Networks, LLM Integration, Model Context Protocol (MCP), Reward Shaping, Policy Gradient, RBAC |
+| **Tools** | Git / GitHub, Docker, AWS, Vercel, Linux, VS Code |
 
 ---
 
 ## 🚀 Projects and Academic Work
+
+### [Relay](https://relay-27m2.onrender.com) — Real-Time Collaboration for Student Clubs
+`TypeScript` `Next.js` `Node.js` `PostgreSQL` `Redis` `WebSockets`
+
+A live task board with presence, cursors, offline editing, and a "stuck map" showing who is blocking whom. The sync engine is written from scratch around an append-only operation log, with no CRDT or sync library. In a chaos test that killed the server owning an event, 0 of 3,333 edits were lost or duplicated.
+
+📂 [`harshitak13/Relay`](https://github.com/harshitak13/Relay) · 🌐 [Live Demo](https://relay-27m2.onrender.com)
+
+---
+
+### [Twiggy](https://github.com/harshitak13/Twiggy) — Food Ordering for AI Assistants over MCP
+`TypeScript` `Next.js` `Express` `PostgreSQL` `MCP`
+
+A commerce API, a remote MCP server with per-user auth, and Genie, a streaming chat agent built on the same MCP tools. Diet, allergen, and budget rules are enforced by the server, so they hold whichever LLM is on the other end.
+
+📂 [`harshitak13/Twiggy`](https://github.com/harshitak13/Twiggy)
+
+---
+
+### [Shaadi Sorted](https://github.com/harshitak13/WINTER-HACKS) — Wedding Seating Planner
+`Python` `AWS Lambda` `Amazon Bedrock` `DynamoDB` `OR-Tools`
+
+Built with Team CTRL_SHE for WeMakeDevs Winter Hacks 2026. Turns a pasted guest list and rules written in Hinglish into a seating plan solved with OR-Tools, then re-plans during the wedding while moving as few guests as possible. Includes a Hindi voice kiosk.
+
+📂 [`harshitak13/WINTER-HACKS`](https://github.com/harshitak13/WINTER-HACKS)
+
+---
+
+### [Foxly](https://foxly-gilt.vercel.app) — Passkey-Based Authentication Platform
+`TypeScript` `Next.js` `Express` `WebAuthn` `PostgreSQL` `Redis`
+
+Passwordless sign-in and device management built on passkeys, with QR-based cross-device sign-in, adaptive risk scoring, multi-device approvals, and emergency recovery.
+
+📂 [`harshitak13/Foxly`](https://github.com/harshitak13/Foxly) · 🌐 [Live Demo](https://foxly-gilt.vercel.app)
+
+---
+
+### [TrustLens](https://github.com/harshitak13/TrustLens) — Package Behaviour Scanner
+`Python` `FastAPI` `Docker` `React`
+
+Runs an npm or Python package in a locked-down, offline sandbox, records its network, file, environment, and process activity, and compares that with what its README claims. Re-runs under different conditions to catch hidden triggers.
+
+📂 [`harshitak13/TrustLens`](https://github.com/harshitak13/TrustLens)
+
+---
 
 ### [CostIQ](https://cost-iq-lovat.vercel.app/) — AI Spend Auditor
 `TypeScript` `Next.js` `Supabase` `Anthropic Claude API`
@@ -133,14 +200,14 @@ Indian Institute of Information Technology, Sri City, India
 
 ---
 
-## 💼 Experience and Leadership
+## 💼 Experience, Leadership and Achievements
 
 **Full Stack Developer Intern** — Atomprix Technologies Pvt Ltd (Vahni AI) *(Jun 2026 – Jul 2026)*  
 Collaborated with the core team on full-stack feature development, testing, and debugging for the Vahni AI product.
 
-**Director, Management Department** — Entrepreneurship Cell, IIIT Sri City *(Sept 2025 – May 2026)*
+**Executive Committee Member** — E-Cell, IIIT Sri City *(Jun 2026 – May 2027)*
 
-**Member, Developer Relations** — Google Developer Groups (GDG) *(Sept 2025 – May 2026)*
+**Finalist** — Tally CodeBrewers (TCB), conducted by Tally
 
 ---
 
