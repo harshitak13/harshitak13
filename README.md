@@ -85,15 +85,6 @@ A commerce API, a remote MCP server with per-user auth, and Genie, a streaming c
 
 ---
 
-### [Shaadi Sorted](https://github.com/harshitak13/WINTER-HACKS) — Wedding Seating Planner
-`Python` `AWS Lambda` `Amazon Bedrock` `DynamoDB` `OR-Tools`
-
-Built with Team CTRL_SHE for WeMakeDevs Winter Hacks 2026. Turns a pasted guest list and rules written in Hinglish into a seating plan solved with OR-Tools, then re-plans during the wedding while moving as few guests as possible. Includes a Hindi voice kiosk.
-
-📂 [`harshitak13/WINTER-HACKS`](https://github.com/harshitak13/WINTER-HACKS)
-
----
-
 ### [Foxly](https://foxly-gilt.vercel.app) — Passkey-Based Authentication Platform
 `TypeScript` `Next.js` `Express` `WebAuthn` `PostgreSQL` `Redis`
 
@@ -112,15 +103,6 @@ Runs an npm or Python package in a locked-down, offline sandbox, records its net
 
 ---
 
-### [CostIQ](https://cost-iq-lovat.vercel.app/) — AI Spend Auditor
-`TypeScript` `Next.js` `Supabase` `Anthropic Claude API`
-
-A free AI spend auditor for startup founders and engineering managers. Input the AI tools your team pays for and get an instant breakdown of overspending, what to switch or downgrade, and exactly how much you could save monthly and annually. Client-side audit engine runs entirely in the browser — no server round-trip needed; Claude API is only invoked for the natural-language summary paragraph.
-
-📂 [`harshitak13/CostIQ`](https://github.com/harshitak13/CostIQ) · 🌐 [Live Demo](https://cost-iq-lovat.vercel.app/)
-
----
-
 ### [Velora Market](https://velora-three-virid.vercel.app) — Multi-Vendor Marketplace
 `TypeScript` `Next.js` `MongoDB` `JWT`
 
@@ -130,39 +112,12 @@ Full-stack marketplace platform with distinct buyer, seller, and admin dashboard
 
 ---
 
-### [Prowider](https://prowider-phi.vercel.app) — Lead Distribution System
-`TypeScript` `Next.js 14` `MongoDB` `Server-Sent Events`
-
-A micro-platform that receives service enquiries and automatically distributes them to up to 3 providers using a rule-based, concurrency-safe allocation algorithm. Uses optimistic locking on MongoDB cursors to correctly serialise concurrent leads without transactions, and delivers real-time dashboard updates over Server-Sent Events.
-
-📂 [`harshitak13/Prowider---Lead-Distribution-System`](https://github.com/harshitak13/Prowider---Lead-Distribution-System) · 🌐 [Live Demo](https://prowider-phi.vercel.app)
-
----
-
 ### [CinePlex](https://cineplex-aupw.vercel.app) — Movie Discovery App
 `React` `Firebase` `TMDB API`
 
 A feature-rich film browser with trending content, genre search, trailer playback, personal watchlists, infinite scroll, and actor pages. Firebase Auth and Firestore handle user data and persistence.
 
 📂 [`harshitak13/cineplex`](https://github.com/harshitak13/cineplex) · 🌐 [Live Demo](https://cineplex-aupw.vercel.app)
-
----
-
-### [JG University Landing Page](https://jg-university-landing-page-rho.vercel.app) — UI Redesign
-`Next.js 15` `Tailwind CSS` `TypeScript`
-
-A modern redesign of JG University's website with a dark luxury academic theme — deep navy backgrounds, gold accents, Playfair Display headings, and animated canvas particles. Features a sticky navbar, marquee ticker, tabbed programmes section, and a multi-column editorial layout.
-
-📂 [`harshitak13/JG_University_Landing_Page`](https://github.com/harshitak13/JG_University_Landing_Page) · 🌐 [Live Demo](https://jg-university-landing-page-rho.vercel.app)
-
----
-
-### [Go Auth Service](https://github.com/harshitak13/GoLang_Backend) — JWT + RBAC Backend
-`Go` `Standard Library only`
-
-A minimal, production-structured Golang backend with JWT authentication and role-based access control. Built with zero external dependencies — PBKDF2-SHA256 password hashing, HS256 JWT signing, and a Go 1.22 ServeMux — all hand-rolled from the standard library. Includes 8 passing integration tests.
-
-📂 [`harshitak13/GoLang_Backend`](https://github.com/harshitak13/GoLang_Backend)
 
 ---
 
